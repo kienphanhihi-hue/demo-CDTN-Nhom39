@@ -1,0 +1,2 @@
+min_throughput_before_mbps,min_throughput_after_mbps,total_throughput_before_mbps,total_throughput_after_mbps,jain_fairness_before,jain_fairness_after,min_throughput_improvement_percent,total_throughput_improvement_percent
+0.15448134222223,1.53741980082351,22524.5398044948,31726.5625162697,0.384417616401672,0.670957038936562,895.213906551796,40.853321717759

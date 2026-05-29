@@ -1,0 +1,1 @@
+Trade-off: fairness gain = 0.2865, total throughput gain = 40.85%. If fairness increases strongly, peak-user rates may reduce; monitor both CDF shift and total throughput.
